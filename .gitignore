@@ -1,0 +1,8 @@
+.venv/
+.uv-cache/
+.hf-home/
+onnx/
+results/*.npy
+__pycache__/
+*.pyc
+.DS_Store

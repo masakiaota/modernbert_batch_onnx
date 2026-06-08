@@ -1,0 +1,18 @@
+[project]
+name = "modernbert-batch-onnx"
+version = "0.1.0"
+description = "PoC for padding-free / packed-batch ModernBERT ONNX inference"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "onnx>=1.17",
+  "onnxruntime>=1.20",
+  "psutil>=6.0",
+  "safetensors>=0.4",
+  "torch>=2.5",
+  "transformers>=4.48",
+]
+
+[tool.uv]
+dev-dependencies = []
